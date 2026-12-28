@@ -62,6 +62,3 @@ import { AdminDashboardNeuWeb } from './admin-dashboard'
 
 The numbers are sample data. Put your own in `src/admin-dashboard/data.ts`. The layout is made for desktop screens, 1440 px and wider.
 
-## Credits
-
-- Base of the design: [neu](https://neu.beyondtheinnovation.com) by Beyond The Innovation (MIT)
